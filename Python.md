@@ -13,6 +13,6 @@ result = s.replace(" ", "").lower().strip().capitalize()
 
 # range()
 excludes the last number
-range(stop): Generates numbers from 0 to stop - 1.
-range(start, stop): Generates numbers from start to stop - 1.
-range(start, stop, step): Generates numbers from start to stop - 1, incrementing by step.
+* range(stop): Generates numbers from 0 to stop - 1.
+* range(start, stop): Generates numbers from start to stop - 1.
+* range(start, stop, step): Generates numbers from start to stop - 1, incrementing by step.
