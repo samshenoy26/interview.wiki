@@ -8,3 +8,13 @@ CIFS (Common Internet File System) is an older, now less common, implementation 
 
 Used for:
 File Sharing, Printer Sharing, Network Browsing, etc
+
+
+DNS
+
+ARP 
+
+SNMP
+Simple Network Management Protocol (SNMP) is an internet standard protocol used to monitor and manage network devices connected over an IP. SNMP is used for communication between routers, switches, firewalls, load balancers, servers, CCTV cameras, and wireless devices.
+
+LDAP
