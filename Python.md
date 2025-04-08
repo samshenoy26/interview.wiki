@@ -51,3 +51,6 @@ except ValueError:
 
 # Convert the string to an integer
 integer_number = int(string_number)
+
+
+linked list
