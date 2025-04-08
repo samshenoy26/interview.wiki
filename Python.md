@@ -37,3 +37,17 @@ original_list = [1, 2, 3, 4, 5]
 new_list = original_list.copy()
 print("Original list:", original_list)
 print("New list:", new_list
+
+
+# try except
+
+try:
+    # Attempt to convert the string to an integer
+    integer_number = int(string_number)
+    print("The integer number is:", integer_number)
+except ValueError:
+    print("The string is not a valid integer.")
+
+
+# Convert the string to an integer
+integer_number = int(string_number)
