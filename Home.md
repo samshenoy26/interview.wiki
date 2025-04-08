@@ -42,4 +42,7 @@ Physical
 
 ![image](https://github.com/user-attachments/assets/58a3af72-e257-446b-acb5-ef17953c06ba)
 
+![Diagram-for-layers-of-OSI-model](https://github.com/user-attachments/assets/71a97c7e-dc48-4a6d-9431-d0138669be87)
+
+
 
