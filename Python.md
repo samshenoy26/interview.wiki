@@ -16,3 +16,24 @@ excludes the last number
 * range(stop): Generates numbers from 0 to stop - 1.
 * range(start, stop): Generates numbers from start to stop - 1.
 * range(start, stop, step): Generates numbers from start to stop - 1, incrementing by step.
+
+
+# lists
+Remember: Lists start iteration at 0.
+
+Here are some common list methods:
+
+append(x): Adds an element x to the end of the list.
+insert(i, x): Inserts an element x at index i.
+remove(x): Removes the first occurrence of element x.
+pop(i): Removes and returns the element at index i.
+sort(): Sorts the list in ascending order.
+reverse(): Reverses the order of the list.
+index(x): Returns the index of the first occurrence of element x.
+count(x): Returns the number of occurrences of element x.
+len(my_list): This function returns the number of elements in my_list.
+
+original_list = [1, 2, 3, 4, 5]
+new_list = original_list.copy()
+print("Original list:", original_list)
+print("New list:", new_list
