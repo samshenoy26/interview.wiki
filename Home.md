@@ -1,4 +1,7 @@
 Welcome to the interview wiki!
+
+https://www.youtube.com/watch?v=vv4y_uOneC0
+
 Application Layer Protocols:
 ![image](https://github.com/user-attachments/assets/b80e5796-ba98-4935-a8f2-16954ad9e305)
 
