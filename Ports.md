@@ -4,4 +4,4 @@ SMB vs Samba
 SMB is a network file sharing protocol, primarily used by Windows, while Samba is an open-source implementation of SMB for Linux/Unix systems, enabling them to interact with Windows networks and access SMB resources
 
 CIFS vs SMB
-CIFS (Common Internet File System) is an older, now less common, implementation of the SMB (Server Message Block) protocol, while SMB is the newer, more robust protocol used for network file sharing, especially in Windows environments
+CIFS (Common Internet File System) is an older, now less common, implementation of the SMB (Server Message Block) protocol, while SMB is the newer, more robust protocol used for network file sharing, especially in Windows environments. (CIFS was rebranded version of SMB but less common)
