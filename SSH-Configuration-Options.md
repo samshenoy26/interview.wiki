@@ -23,6 +23,10 @@ This process ensures that both parties can establish a shared secret key without
 MACs (Message Authentication Codes) are used to verify the integrity and authenticity of the data being transmitted. 
 They ensure that the data has not been tampered with during transmission.
 
+Below is the example of HMAC. But in general, that's how MAC works
+![image](https://github.com/user-attachments/assets/f654ebcd-2b24-4096-b659-727edefd0677)
+
+
 
 Following link contains commands for SSH config displaying:
 https://infotechys.com/list-secure-ssh-macs-ciphers-kexalgorithms/
