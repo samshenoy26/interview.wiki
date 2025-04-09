@@ -24,6 +24,9 @@ MACs (Message Authentication Codes) are used to verify the integrity and authent
 They ensure that the data has not been tampered with during transmission.
 
 
+Following link contains commands for SSH config displaying:
+https://infotechys.com/list-secure-ssh-macs-ciphers-kexalgorithms/
+
 
 # TLS Cipher Suites
 
