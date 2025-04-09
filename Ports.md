@@ -1,3 +1,9 @@
+Port 23:
+Telnet - Non-secure version of SSH
+
+Port 22:
+SSH
+
 Port 445:
 
 SMB vs Samba
