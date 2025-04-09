@@ -34,8 +34,11 @@ count(x): Returns the number of occurrences of element x.
 len(my_list): This function returns the number of elements in my_list.
 
 `original_list = [1, 2, 3, 4, 5]`
+
 `new_list = original_list.copy()`
+
 `print("Original list:", original_list)`
+
 `print("New list:", new_list)`
 
 
