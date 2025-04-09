@@ -11,10 +11,22 @@ File Sharing, Printer Sharing, Network Browsing, etc
 
 
 DNS
+Port: 53
+
 
 ARP 
+
+![image](https://github.com/user-attachments/assets/ca677d2a-ca7f-416f-98f3-9c77e1ce517c)
+
+
+
+DHCP
+This assigns IP address to a computer when it connects to a network. 
+DHCP is a client/server connectionless protocol using UDP port 68 for the client and 67 for the server.
 
 SNMP
 Simple Network Management Protocol (SNMP) is an internet standard protocol used to monitor and manage network devices connected over an IP. SNMP is used for communication between routers, switches, firewalls, load balancers, servers, CCTV cameras, and wireless devices.
 
 LDAP
+
+
