@@ -1,4 +1,4 @@
-SSH Cipher Suites
+# SSH Cipher Suites
 Ciphers aes256-ctr,aes256-gcm@openssh.com
 
 HostKeyAlgorithms rsa-sha2-512
@@ -7,7 +7,25 @@ KexAlgorithms ecdh-sha2-nistp384
 
 MACs hmac-sha2-512,hmac-sha2-512-etm@openssh.com,umac-128@openssh.com
 
-TLS Cipher Suites
+
+Ciphers are algorithms used to encrypt the data transmitted between the client and server. 
+They ensure that the data remains confidential and cannot be read by unauthorized parties.
+
+HostKeyAlgorithms are algorithms used to verify the identity of the SSH server.
+When a client connects to a server, it uses these algorithms to ensure that it is communicating with the correct server and not an imposter.
+
+![image](https://github.com/user-attachments/assets/c03beb06-159b-4621-9f94-ff8c4904319f)
+
+
+KexAlgorithms (Key Exchange Algorithms) are used to securely exchange cryptographic keys between the client and server. 
+This process ensures that both parties can establish a shared secret key without it being intercepted by an attacker.
+
+MACs (Message Authentication Codes) are used to verify the integrity and authenticity of the data being transmitted. 
+They ensure that the data has not been tampered with during transmission.
+
+
+
+# TLS Cipher Suites
 
 ![image](https://github.com/user-attachments/assets/71a6b8d5-74c9-4b78-9739-94bdedbf6f35)
 https://www.youtube.com/watch?v=P1v6QA0W7Xw
