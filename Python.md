@@ -33,20 +33,24 @@ index(x): Returns the index of the first occurrence of element x.
 count(x): Returns the number of occurrences of element x.
 len(my_list): This function returns the number of elements in my_list.
 
-original_list = [1, 2, 3, 4, 5]
-new_list = original_list.copy()
-print("Original list:", original_list)
-print("New list:", new_list
+`original_list = [1, 2, 3, 4, 5]`
+`new_list = original_list.copy()`
+`print("Original list:", original_list)`
+`print("New list:", new_list)`
 
 
-# try except
+`alphabet = [False] * 26`
+`[False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False]`
 
-try:
-    # Attempt to convert the string to an integer
-    integer_number = int(string_number)
-    print("The integer number is:", integer_number)
-except ValueError:
-    print("The string is not a valid integer.")
+
+`# try except`
+
+`try:`
+    `# Attempt to convert the string to an integer`
+    `integer_number = int(string_number)`
+    `print("The integer number is:", integer_number)`
+`except ValueError:`
+    `print("The string is not a valid integer.")`
 
 
 # Convert the string to an integer
