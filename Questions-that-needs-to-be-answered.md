@@ -20,3 +20,7 @@ Forward Secrecy (FS), also known as Perfect Forward Secrecy (PFS):
 How it works:
 * Each session uses a unique, ephemeral session key, meaning it's generated for that specific session and discarded afterward. 
 * This ensures that even if a long-term private key is compromised, only the session keys derived from that key are at risk, not the data from previous sessions
+
+
+
+How does SSH keys work: https://www.youtube.com/watch?v=dPAw4opzN9g
