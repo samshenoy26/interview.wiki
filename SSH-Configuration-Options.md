@@ -36,3 +36,12 @@ https://infotechys.com/list-secure-ssh-macs-ciphers-kexalgorithms/
 
 ![image](https://github.com/user-attachments/assets/71a6b8d5-74c9-4b78-9739-94bdedbf6f35)
 https://www.youtube.com/watch?v=P1v6QA0W7Xw
+
+
+What is the distinction between RSA and Diffie-Hellman key exchange?
+* RSA is used to exchange keys for asymmetric encryption while Diffie-Hellman is used for sharing the keys for symmetric encryption.
+* Authentication: RSA authenticates the parties involved in communication while Diffie-Hellman does not authenticate either party involved in communication.
+* Ephemeral Keys: Generating keys for each and every session(Ephemeral keys) in RSA is extremely difficult opposed to Diffie-Hellman, which provides an extremely easy generation of keys.
+* RSA 1024 bits are less robust in comparison to Diffie-Hellman 1024 bits keys.
+https://medium.com/geekculture/what-is-the-distinction-between-rsa-and-diffie-hellman-key-exchange-b14656c73ad
+
