@@ -26,7 +26,7 @@ They ensure that the data has not been tampered with during transmission.
 Below is the example of HMAC. But in general, that's how MAC works
 ![image](https://github.com/user-attachments/assets/f654ebcd-2b24-4096-b659-727edefd0677)
 
-
+### Link to Video where a complete SSH connection is shown in WireShark: https://www.youtube.com/watch?v=0Sffl7YO0aY
 
 Following link contains commands for SSH config displaying:
 https://infotechys.com/list-secure-ssh-macs-ciphers-kexalgorithms/
