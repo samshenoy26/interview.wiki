@@ -6,3 +6,8 @@ IPv4
 
 IPv6
 ![image](https://github.com/user-attachments/assets/e8ea88ef-1a79-473b-97b0-fad236dbaca3)
+
+
+
+References:
+https://www.interviewbit.com/networking-interview-questions/#what-is-ipv4
