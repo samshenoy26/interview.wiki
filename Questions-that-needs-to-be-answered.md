@@ -3,3 +3,8 @@ In SUSE Linux Enterprise Server (SLES) 15, passwords are stored in the /etc/shad
 Passwords are stored in a hashed format using algorithms SHA-512.
 
 ![image](https://github.com/user-attachments/assets/39026a74-7901-4d38-8fb8-998cc8a40e65)
+
+
+
+
+A null session is an anonymous connection (with no username or password) to unprotected shares of a Windows system
