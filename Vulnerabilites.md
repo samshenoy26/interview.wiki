@@ -34,6 +34,6 @@ http://example.com/index.php?file=../../../../etc/passwd
 ![image](https://github.com/user-attachments/assets/22586243-c629-48ee-a77e-a7d0cbece2da)
 
 
-
+# RFI
 
 # RCE
