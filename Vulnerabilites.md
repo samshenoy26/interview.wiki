@@ -11,10 +11,10 @@ This is stored SQL Injection
 ### Out-of-Band
 
 
-#SSRF
+# SSRF
 
 
-#Path Traversal
+# Path Traversal
 Path Traversal focuses on accessing files outside the intended directory
 http://example.com/images/../../../../etc/passwd
 ### absolute path
@@ -26,7 +26,7 @@ An application may require the user-supplied filename to start with the expected
 ### null byte
 An application may require the user-supplied filename to end with an expected file extension, such as .png. In this case, it might be possible to use a null byte to effectively terminate the file path before the required extension. For example: filename=../../../etc/passwd%00.png
 
-#LFI
+# LFI
 LFI focuses on the execution of included files
 http://example.com/index.php?file=../../../../etc/passwd
 
@@ -36,4 +36,4 @@ http://example.com/index.php?file=../../../../etc/passwd
 
 
 
-#RCE
+# RCE
