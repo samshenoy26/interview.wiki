@@ -35,5 +35,6 @@ http://example.com/index.php?file=../../../../etc/passwd
 
 
 # RFI
+RFI focuses on the execution of any arbitrary file from a remote location.
 
 # RCE
