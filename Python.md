@@ -61,3 +61,7 @@ integer_number = int(string_number)
 
 
 linked list
+
+
+# eval()
+convert input into to a list.
