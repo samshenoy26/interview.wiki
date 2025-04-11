@@ -16,3 +16,12 @@ frame-ancestors: Specifies valid sources that can embed the page.
 frame-ancestors 'none';
 
 'unsafe-inline' 'unsafe-eval' should not be used. Instead use nonce or hash values.
+
+# X-Frame-Options: 
+Prevents clickjacking by controlling whether your site can be embedded in frames.
+
+X-Frame-Options: DENY
+
+
+
+
