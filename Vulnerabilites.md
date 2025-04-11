@@ -86,3 +86,9 @@ Save the below content in a .php file and upload it to vulnerable machine:
 Then try to run commands like this 
 
 `http://target.com/shell.php?cmd=ls`
+
+
+
+# Log4J
+RCE Vulnerability
+https://raxis.com/blog/log4j-exploit/
