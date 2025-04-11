@@ -1,0 +1,1 @@
+https://www.paloaltonetworks.com/cyberpedia/what-is-an-endpoint
