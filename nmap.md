@@ -27,9 +27,9 @@ nmap -Pn
 if you don't specify a port range with the -p flag, Nmap scans the most common 1,000 TCP ports.
 
 
--T0 (paranoid): Very slow, used for intrusion detection system (IDS) evasion.
--T1 (sneaky): Slow, also for IDS evasion.
--T2 (polite): Reduces load on the target system.
--T3 (normal): The default timing, a balanced approach.
--T4 (aggressive): Speeds up the scan, assumes a reliable network.
--T5 (insane): Very fast, can overwhelm the target and increase the risk of detection.
+* -T0 (paranoid): Very slow, used for intrusion detection system (IDS) evasion.
+* -T1 (sneaky): Slow, also for IDS evasion.
+* -T2 (polite): Reduces load on the target system.
+* -T3 (normal): The default timing, a balanced approach.
+* -T4 (aggressive): Speeds up the scan, assumes a reliable network.
+* -T5 (insane): Very fast, can overwhelm the target and increase the risk of detection.
