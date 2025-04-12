@@ -21,6 +21,19 @@ File Sharing, Printer Sharing, Network Browsing, etc
 
 ### Port: 53
 DNS
+1. You type the domain name: You enter "[www.example.com](https://www.example.com/)" into your web browser's address bar.
+2. Your computer asks a recursive DNS server: Your computer sends a request to a DNS server (usually provided by your internet service provider or a public DNS server like Google's 8.8.8.8) asking, "What is the IP address for [www.example.com](https://www.example.com/)?"
+3. The recursive DNS server checks its cache: The recursive DNS server first checks if it already knows the IP address for "[www.example.com](https://www.example.com/)" from a previous request. If it does, it sends the IP address back to your computer.
+
+If the IP address is not cached, the recursive DNS server starts querying:
+
+It first asks a root server, "Where can I find information about .com domains?"
+The root server responds with the address of a .com top-level domain (TLD) server.
+The recursive DNS server then asks the .com TLD server, "Where can I find information about example.com?"
+The .com TLD server replies with the address of the authoritative DNS server for "example.com".
+Finally, the recursive DNS server asks the authoritative DNS server for "example.com", "What is the IP address for [www.example.com](https://www.example.com/)?"
+The authoritative DNS server responds with the correct IP address (e.g., 93.184.216.34).
+The recursive DNS server sends the IP address to your computer: The recursive DNS server sends the IP address (93.184.216.34) back to your computer.
 
 
 
