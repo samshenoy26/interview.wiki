@@ -1,3 +1,6 @@
+Port 21:
+FTP
+
 Port 23:
 Telnet - Non-secure version of SSH
 
