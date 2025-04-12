@@ -46,7 +46,14 @@ len(my_list): This function returns the number of elements in my_list.
 `[False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False]`
 
 
-`# try except`
+Lists are ordered collections. The order in which you add elements is preserved. You can access elements in a list by their index.
+
+Sets are unordered collections. You cannot access elements in a set using an index.
+
+
+
+
+# try except
 
 `try:`
     `# Attempt to convert the string to an integer`
