@@ -39,3 +39,9 @@ Simple Network Management Protocol (SNMP) is an internet standard protocol used 
 LDAP
 
 
+NAT
+How NAT Works:
+
+* NAT allows multiple devices on a private network to share a single public IP address.
+* When a device on a private network wants to communicate with a device on the internet, the NAT device (usually a router) translates the private IP address of the originating device to its own public IP address.
+* The NAT device keeps a record of these translations, so when the response comes back from the internet, it knows which device on the private network to send it to.
