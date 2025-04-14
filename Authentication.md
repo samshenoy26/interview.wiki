@@ -43,33 +43,33 @@ Resource Access: The client uses the access token to access the protected resour
 # Test Cases
 
 ## SAML	
-SAML External Entity Injection and Expansion
-	SAML Signature Validation
-	XML Signature Wrapping Vulnerabilities in SAML Endpoint
-	SAML - Certificate Validity
-	SAML - Unsigned Logout Request
-	Excessive SAML Assertion Validity Duration
+* SAML External Entity Injection and Expansion
+* 	SAML Signature Validation
+* 	XML Signature Wrapping Vulnerabilities in SAML Endpoint
+* 	SAML - Certificate Validity
+* 	SAML - Unsigned Logout Request
+* 	Excessive SAML Assertion Validity Duration
 ## JWT	
-JWT/Generic Token discloses Sensitive Information
-	Resource Server Does Not Validate JWT
-	Resource Server Accepts the None Algorithm for JWT
-	JWT Token Key Confusion
-	Expired & Revoked JWTs Not Rejected
+* JWT/Generic Token discloses Sensitive Information
+* 	Resource Server Does Not Validate JWT
+* 	Resource Server Accepts the None Algorithm for JWT
+* 	JWT Token Key Confusion
+* 	Expired & Revoked JWTs Not Rejected
 ## Oauth 2.0	
-OAuth 2.0 Client Secret Hard-Coded at Client
-	Insecure Storage of OAuth Access And Refresh Tokens at Client
-	Overly Broad OAuth 2.0 Token Scope
-	OAuth 2.0 Redirect URI Not Validated
-	OAuth 2.0 Access Tokens Have an Overly Long Expiration Time
-	Weak Handle-Based OAuth 2.0 Access Tokens
-	OAuth 2.0 Authorization Code Can Be Used More Than Once
-	Weak OAuth 2.0 Authorization Code
-	OAuth 2.0 Authorization Code Not Bound To Client
-	Missing or Insufficient Rate Limiting
+* OAuth 2.0 Client Secret Hard-Coded at Client
+* 	Insecure Storage of OAuth Access And Refresh Tokens at Client
+* 	Overly Broad OAuth 2.0 Token Scope
+* 	OAuth 2.0 Redirect URI Not Validated
+* 	OAuth 2.0 Access Tokens Have an Overly Long Expiration Time
+* 	Weak Handle-Based OAuth 2.0 Access Tokens
+* 	OAuth 2.0 Authorization Code Can Be Used More Than Once
+* 	Weak OAuth 2.0 Authorization Code
+* 	OAuth 2.0 Authorization Code Not Bound To Client
+* 	Missing or Insufficient Rate Limiting
 ## WebSockets	
-TLS/SSL is not enabled on WebSocket endpoint
-	TLS/SSL is not enforced on WebSocket endpoint
-	Cross Site Web Socket Hijacking (No Origin header validation)
+* TLS/SSL is not enabled on WebSocket endpoint
+* 	TLS/SSL is not enforced on WebSocket endpoint
+* 	Cross Site Web Socket Hijacking (No Origin header validation)
 
 
 
