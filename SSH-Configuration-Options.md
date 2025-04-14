@@ -46,6 +46,7 @@ https://www.youtube.com/watch?v=P1v6QA0W7Xw
 https://medium.com/geekculture/what-is-the-distinction-between-rsa-and-diffie-hellman-key-exchange-b14656c73ad
 
 # How secret key is generated:
+https://www.youtube.com/watch?v=d1KXDGgwIpA (Explains what Diffie-Hellman is)
 https://www.youtube.com/watch?v=M-0qt6tdHzk
 
 
