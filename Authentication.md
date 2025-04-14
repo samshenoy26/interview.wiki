@@ -1,3 +1,5 @@
+# LDAP
+
 # JWT
 * Header: type of token (JWT) and the signing algorithm used (e.g., HMAC SHA256 or RSA).
 {
