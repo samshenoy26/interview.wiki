@@ -16,6 +16,43 @@ A null session is an anonymous connection (with no username or password) to unpr
 Phishing is a broad, mass-targeted attack, while spear phishing is a highly targeted and personalized attack, focusing on specific individuals or organizations to gain access to sensitive information
 
 
+
+
+programming 
+
+
+saml and AD 
+cloud authentication
+
+
+
+exflitration 
+
+
+injecting malware 
+
+
+
+
+Prasanth Elangovan
+18:15
+ICMP - https://www.youtube.com/watch?v=5-TyazhyHsk
+HTTP - https://www.youtube.com/watch?v=Cu8RbPo8gm0&t=1s
+https://www.youtube.com/watch?v=0Fn3VD3_ZPA
+https://www.youtube.com/watch?v=irVd4TDXm3k
+https://www.youtube.com/watch?v=ftCy-seCNjc
+
+
+http 3.0
+
+
+https://developer.mozilla.org/
+
+
+chromebook
+
+
+
 Forward Secrecy (FS), also known as Perfect Forward Secrecy (PFS):
 How it works:
 * Each session uses a unique, ephemeral session key, meaning it's generated for that specific session and discarded afterward. 
