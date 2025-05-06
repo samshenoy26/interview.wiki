@@ -72,3 +72,8 @@ linked list
 
 # eval()
 convert input into to a list.
+
+
+### Type Conversion and Type Casting
+Type conversion is done by the python itself. 
+Type casting is manually changing the type.
