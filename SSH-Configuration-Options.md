@@ -49,4 +49,8 @@ https://medium.com/geekculture/what-is-the-distinction-between-rsa-and-diffie-he
 https://www.youtube.com/watch?v=d1KXDGgwIpA (Explains what Diffie-Hellman is)
 https://www.youtube.com/watch?v=M-0qt6tdHzk
 
+Difference between AES and RSA:
+
+AES is a symmetric encryption algorithm that uses the same secret key for both encryption and decryption, providing speed and efficiency for large data sets. RSA is an asymmetric encryption algorithm that uses a public-private key pair, making it ideal for secure key exchanges but slower for bulk data encryption.
+
 
